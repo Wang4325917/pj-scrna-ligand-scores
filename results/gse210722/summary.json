@@ -1,0 +1,6 @@
+{
+  "n_genes_table": 2844,
+  "n_annotated": 278,
+  "direction_assumption": "chronic - acute",
+  "provenance_caveat": "GEO does not state in vivo vs cultured isolates"
+}

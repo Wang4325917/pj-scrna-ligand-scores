@@ -1,0 +1,2 @@
+comparison,n_patients,mean_diff,n_positive,sign_test_p,wilcoxon_p,per_patient
+Tissue - Blood,2,0.29263745092160187,2,0.5,,PJI_1:0.304;PJI_2:0.281

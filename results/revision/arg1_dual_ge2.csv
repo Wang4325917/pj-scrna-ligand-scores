@@ -1,0 +1,7 @@
+patient,comp,size,sum,pct
+PJI_1,Blood,6627,414,6.25
+PJI_1,Tissue,7320,1941,26.52
+PJI_2,Blood,6799,584,8.59
+PJI_2,Tissue,7773,220,2.83
+PJI_5,Blood,3004,545,18.14
+PJI_5,Tissue,2427,195,8.03

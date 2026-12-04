@@ -1,0 +1,7 @@
+patient,compartment,n_cells,n_T,pct_T
+PJI_1,Blood,6627,1173,17.7
+PJI_1,Tissue,7320,1737,23.73
+PJI_2,Blood,6799,810,11.91
+PJI_2,Tissue,7773,332,4.27
+PJI_5,Blood,3004,423,14.08
+PJI_5,Tissue,2427,52,2.14

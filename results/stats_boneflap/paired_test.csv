@@ -1,0 +1,2 @@
+comparison,n_patients,mean_diff,n_positive,sign_test_p,wilcoxon_p,per_patient
+BoneFlap - Blood,4,0.4331114888191223,3,0.625,,P11:0.717;P14:-0.237;P15:0.362;P7:0.890
